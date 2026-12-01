@@ -1,3 +1,3 @@
-FROM registry.k8s.io/defaultbackend-amd64:1.5
+FROM ubuntu:20.04
 LABEL maintainer="sre team"
 
